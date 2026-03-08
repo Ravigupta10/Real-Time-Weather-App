@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-image: url(images/weather\ background.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .weather-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+  }
+  
+  h1 {
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  #city {
+    padding: 10px;
+    font-size: 16px;
+    width: 80%;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+  }
+  
+  #city:focus {
+    outline: none;
+    border-color: #007bff;
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  #toggleUnitBtn {
+    background-color: #28a745;
+  }
+  
+  #toggleUnitBtn:hover {
+    background-color: #218838;
+  }
+  
+  .weather-info {
+    margin-top: 20px;
+    display: none;
+  }
+  
+  .weather-info h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  
+  .weather-info div {
+    font-size: 18px;
+    margin: 5px 0;
+  }
+  
+  #loading {
+    font-size: 18px;
+    color: #007bff;
+    font-weight: bold;
+  }
+  
+  #weatherIcon img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+  }
+  
